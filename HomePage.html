@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Reto Retro - Home Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript/searchdata.js"></script>
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <div class="header">
+        <a href="HomePage.html" class="logo-link"><img src="images/Retologo.png" alt="Reto Retro Logo" class="logo-img"></a>
+        
+        <div class="header-title">
+          <a href="ContentPage.html">Music & Facts</a>
+          |
+          <a href="RequestForm.html">Request Form</a>
+        </div>
+        
+        <div class="right">
+          <details class="search">
+            <summary class="searchbox">
+              <img src="images/searchicon.png" class="search-icon" alt="Search Icon">
+              <input type="text" id="Searchbar" placeholder="Search..." title="Type in a category" oninput="search()">
+            </summary>
+
+            <div class="search-content">
+              <ul id="Menu"></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+<!----------------------------------------------------------------------->      
+      <div class="main">
+        <div class="sidebar left-panel">
+          <div class="dropdown">
+            <button class="dropbtn">
+              <img src="images/menubutton.png">
+            </button>
+
+            <div class="dropdown-content">
+              <a href="HomePage.html">Home Page</a>
+              <a href="ContentPage.html">Music & Facts</a>
+              <a href="RequestForm.html">Request Form</a>
+              <a href="Disclaimer.html">Disclaimer</a>
+            </div>
+          </div>
+          
+          <center><h3>Request Form</h3></center>
+          <p>
+If you’d like to request more facts about a certain genre, album, or singer, please follow the link below to the request form and give us your request!</p>
+          
+          <center><a href="RequestForm.html">Request Form</a></center>
+        </div>
+
+
+
+        <div class="content">
+          <center><h1>Welcome to Reto Retro!!!</h1></center>
+          <h2 id="about-section">What this website is about:</h2>
+          <p>
+This website was a college project which soon became a personal project which has been built to bring music history to life in a fun and easy way to explore. It highlights iconic songs from different decades and shares the surprising stories, creative moments, and behind‑the‑scenes facts that shaped them, and also provides other songs with their facts too. The whole idea is to make discovering classic tracks feel interesting and accessible, whether you’re a casual listener or someone who loves digging into how lyrics in music is made.</p>
+  
+          <center><img src="images/rockguitar.jpg"></center>
+          
+          <h2>Content in this website:</h2>
+          <p>
+You’ll find decade‑based sections packed with song facts, album covers, and links to official music videos so you can dive deeper into each track. A dropdown menu on the left helps you jump around the site quickly, while the navigation bar at the top keeps everything simple and organised. The Reto Retro logo in the top-left corner also works as a home button, so you can get back to the main page anytime with one click. Altogether, the site is designed to feel clean, modern, and user‑friendly while still keeping that retro vibe.</p>
+          
+          <h2 id="more-info">More Information!!!</h2>
+          <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Rock_music">Wikipedia - Rock Music</a></li>
+            <li><a href="https://www.britannica.com/art/rock-music">Britannica - Rock Music Overview</a></li>
+            <li><a href="https://www.musicianwave.com/history-of-rock-music/">Musician Wave - History of Rock Music</a></li>
+          </ul>
+        </div>
+
+
+
+      <div class="sidebar right-panel">
+        </div>
+      </div>
+<!----------------------------------------------------------------------->      
+      <div class="footer">
+        <p>&copy; 2026 Reto Retro. All rights reserved.</p>
+        <a href="Disclaimer.html">Disclaimer</a>
+      </div>
+
+    </div>
+    <script src="JavaScript/java.js"></script>
+  </body>
+</html>

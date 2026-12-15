@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Reto Retro - Decades</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript/searchdata.js"></script>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <!--The Home Button Logo-->
+        <a href="HomePage.html" class="logo-link"><img src="images/Retologo.png" alt="Reto Retro Logo" class="logo-img"></a>
+        <!----------------------------------------------------------------------->
+        <div class="header-title">
+          <a href="HomePage.html">Home Page</a>
+          |
+          <a href="RequestForm.html">Request Form</a>
+        </div>
+        <!----------------------------------------------------------------------->
+        <!--The Search Bar-->
+        <div class="right">
+          <details class="search">
+            <summary class="searchbox">
+              <img src="images/searchicon.png" class="search-icon" alt="Search Icon">
+              <input type="text" id="Searchbar" placeholder="Search..." title="Type in a category" oninput="search()">
+            </summary>
+            <!----------------------------------------------------------------------->
+            <div class="search-content">
+              <ul id="Menu"></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+      <!----------------------------------------------------------------------->
+      <div class="main">
+        <div class="sidebar left-panel">
+          <div class="dropdown">
+            <button class="dropbtn">
+              <img src="images/menubutton.png">
+            </button>
+            <!----------------------------------------------------------------------->
+            <div class="dropdown-content">
+              <a href="HomePage.html">Home Page</a>
+              <a href="ContentPage.html">Music & Facts</a>
+              <a href="RequestForm.html">Request Form</a>
+              <a href="Disclaimer.html">Disclaimer</a>
+            </div>
+          </div>
+          <!----------------------------------------------------------------------->
+          <!--Request Form Notice-->
+          <h3>Request Form</h3>
+          <p>
+            If you’d like to request more facts about a certain genre, album, or singer, please follow the link below to the request form and give us your request!
+          </p>
+          <a href="RequestForm.html">Request Form</a>
+        </div>
+        <!----------------------------------------------------------------------->
+        <div class="content">
+          <h1>Artists In Their Decades</h1>
+          <div class="row-buttons">
+            <!--Back button-->
+            <button onclick="location.href='HomePage.html'">Back</button>
+            <!--Expand/Collapse All button-->
+            <button id="toggle-all">Expand All</button>
+          </div>
+          <!----------------------------------------------------------------------->
+          <button class="accordion" id="#">1970s</button>
+          <div class="panel">
+            <h2 id="#">The 1970s and Their Rock Artists</h2>
+            <p>
+              "1970s rock" is a genre that emerged in the early 1970s, characterized by its emphasis on guitar-driven melodies and powerful vocals. It was a time of experimentation and innovation in the music industry, with bands like Led Zeppelin, Pink Floyd, and Deep Purple leading the charge.<br>
+              <br>Below is the list of artists we have for the 1970s. The links will take you to each individual artists' page with their songs' facts!
+            </p><br>
+            <ul>
+              <li>
+                Led Zeppelin: Click <a href="LedZeppelin.html">here</a> for their page! <!--See if you can add a picture of the band members on the right here.-->
+              </li>
+            </ul>
+          </div>
+          <!----------------------------------------------------------------------->
+          <button class="accordion" id="#">1980s</button>
+          <div class="panel">
+            <h2 id="#">The 1980s and Their Rock Artists</h2>
+            <p>
+              [DESCRIPTION ABOUT 1980S]
+            </p><br>
+            <ul>
+              <li>
+                Journey: Click <a href="#">here</a> for their page!
+              </li>
+            </ul>
+          </div>
+          <!----------------------------------------------------------------------->
+          <button class="accordion" id="#">1990s</button>
+          <div class="panel">
+            <h2 id="#">The 1990s and Their Rock Artists</h2>
+            <p>
+              [DESCRIPTION ABOUT 1990S]
+            </p><br>
+            <ul>
+              <li>
+                Nirvana: Click <a href="#">here</a> for their page!
+              </li>
+              <li>
+                Foo Fighters: Click <a href="#">here</a> for their page!
+              </li>
+              <li>
+                Alice and Chains: Click <a href="#">here</a> for their page!
+              </li>
+            </ul>
+          </div>
+          <!----------------------------------------------------------------------->
+          <button class="accordion" id="#">2000s</button>
+          <div class="panel">
+            <h2 id="#">The 2000s and Their Rock Artists</h2>
+            <p>
+              [DESCRIPTION ABOUT 2000S]
+            </p><br>
+            <ul>
+              <li>
+                Coldplay: Click <a href="#">here</a> for their page!
+              </li>
+            </ul>
+          </div>
+          <!----------------------------------------------------------------------->
+          <div id="myModal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="img01">
+            <div id="caption"></div>
+          </div>
+        </div>
+        <!----------------------------------------------------------------------->
+        <div class="sidebar right-panel">
+        </div>
+      </div>
+      <!----------------------------------------------------------------------->
+      <div class="footer">
+        <p>&copy; 2026 Reto Retro. All rights reserved.</p>
+        <a href="Disclaimer.html">Disclaimer</a>
+      </div>
+    </div>
+    <script src="JavaScript/java.js"></script>
+  </body>
+</html>

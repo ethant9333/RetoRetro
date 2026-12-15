@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Reto Retro - Request Form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript/searchdata.js"></script>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <a href="HomePage.html" class="logo-link"><img src="images/Retologo.png" alt="Reto Retro Logo" class="logo-img"></a>
+      
+        <div class="header-title">
+          <a href="HomePage.html">Home Page</a>
+          |
+          <a href="ContentPage.html">Music & Facts</a>
+        </div>
+      
+        <div class="right">
+          <details class="search">
+            <summary class="searchbox">
+              <img src="images/searchicon.png" class="search-icon" alt="Search Icon">
+              <input type="text" id="Searchbar" placeholder="Search..." title="Type in a category" oninput="search()">
+            </summary>
+
+            <div class="search-content">
+              <ul id="Menu"></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    
+      <div class="main">
+        <div class="sidebar left-panel">
+          <div class="dropdown">
+            <button class="dropbtn">
+              <img src="images/menubutton.png"></img>
+            </button>
+
+            <div class="dropdown-content">
+              <a href="HomePage.html">Home Page</a>
+              <a href="ContentPage.html">Music & Facts</a>
+              <a href="RequestForm.html">Request Form</a>
+              <a href="Disclaimer.html">Disclaimer</a>
+            </div>
+          </div>
+        </div>
+      
+        <div class="content">
+          <center><h1 id="request-form">Request More Music Here!</h1></center>
+          <center><h3>Please fill out the form below to request more content.</h3></center>
+
+          <form>
+            <iframe class="iframe" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAO__dSFBOBUMzdBWVY1S1M5OTg5UE83V1hTU0pQNlhESi4u&embed=true" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen></iframe>
+          </form>
+        
+        </div>
+
+        <div class="sidebar right-panel">
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>&copy; 2026 Reto Retro. All rights reserved.</p>
+        <a href="Disclaimer.html">Disclaimer</a>
+      </div>
+    </div>
+    <script src="JavaScript/java.js"></script>
+  </body>
+</html>

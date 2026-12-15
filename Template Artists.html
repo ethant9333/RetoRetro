@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Reto Retro - Led Zeppelin</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript/searchdata.js"></script>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <a href="HomePage.html" class="logo-link"><img src="images/Retologo.png" alt="Reto Retro Logo" class="logo-img"></a>
+
+        <div class="header-title">
+          <a href="HomePage.html">Home Page</a>
+          |
+          <a href="RequestForm.html">Request Form</a>
+        </div>
+      
+        <div class="right">
+          <details class="search">
+            <summary class="searchbox">
+              <img src="images/searchicon.png" class="search-icon" alt="Search Icon">
+              <input type="text" id="Searchbar" placeholder="Search..." title="Type in a category" oninput="search()">
+            </summary>
+
+            <div class="search-content">
+              <ul id="Menu"></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
+<!----------------------------------------------------------------------->
+
+      <div class="main">
+        <div class="sidebar left-panel">
+          <div class="dropdown">
+            <button class="dropbtn">
+              <img src="images/menubutton.png">
+            </button>
+          
+            <div class="dropdown-content">
+              <a href="HomePage.html">Home Page</a>
+              <a href="ContentPage.html">Music & Facts</a>
+              <a href="RequestForm.html">Request Form</a>
+              <a href="Disclaimer.html">Disclaimer</a>
+            </div>
+          </div>
+
+          <center><h3>Request Form</h3></center>
+          <p>
+            If you’d like to request more facts about a certain genre, album, or singer, please follow the link below to the request form and give us your request!
+          </p>
+
+          <center><a href="RequestForm.html">Request Form</a></center>
+        </div>
+
+        <div class="content">
+          <h1>Led Zeppelin</h1>
+          <p>
+            Led Zeppelin was a British rock band formed in 1968, featuring Robert Plant, Jimmy Page, John Paul Jones, and John Bonham. 
+            Widely regarded as one of the most influential rock bands of all time, they blended hard rock, blues, folk, and progressive elements to create a powerful and distinctive sound. 
+            Their music ranged from heavy, guitar-driven classics such as Whole Lotta Love and Black Dog to epic, more acoustic pieces like Stairway to Heaven. 
+            Known for their musical innovation, virtuosity, and electrifying live performances, Led Zeppelin played a major role in shaping both hard rock and heavy metal during the 1970s.
+          </p>
+
+          <p>
+            If you want to see their website, click this link: <a href="https://www.ledzeppelin.com/?frontpage=true">www.ledzeppelin.com</a>
+          </p>
+
+          <div class="row-buttons">
+            <!--Back button-->
+            <button onclick="location.href='ContentPage.html'">Back</button>
+            <!--Expand/Collapse All button-->
+            <button id="toggle-all">Expand All</button>
+          </div>
+          
+          <!----------------------------------------------------------------------->
+
+          <button class="accordion" id="#">Stairway To Heaven – 1971</button>
+          <div class="panel">
+            <h3>Did You Know?</h3>
+            <h4>
+              The guitar solo in “Stairway to Heaven” was improvised on the spot by Jimmy Page.
+            </h4>
+            <p>
+              Even though the solo is now considered one of the greatest in rock history, Jimmy Page, the band's guitarist, recorded several improvised takes, and the final version on the album is simply the one he liked best. This adds to the song’s legendary status - a masterpiece created in the moment.<br>
+              Source: <a href="https://www.loudersound.com/features/led-zeppelin-jimmy-page-stairway-to-heaven-interview">www.loudersound.com</a>
+            </p>
+            
+            <center><img id="#" class="album-cover" src="images/stairway.jpg" alt="Stairway To Heaven – Led Zeppelin" style="width:100%;max-width:300px">
+              <br>Source: <a href="https://www.albumartworkfinder.com/album/580708175/led-zeppelin-iv-remastered-led-zeppelin">www.albumartworkfinder.com</a>
+            </center>
+            
+            <p>
+              Here's a sample video below of Led Zeppelin's official "Stairway to Heaven" music video on YouTube. If you would like to watch the entire video, click this <a href="https://youtu.be/QkF3oxziUI4?si=STAJc4YZfqNwBXAB">link</a> to take you to their official YouTube video.
+            </p>
+            
+            <video controls width="100%" style="border: 3px solid #FF0000; margin-bottom: 20px; display: block;" >
+              <source src="https://github.com/58784-college/videos/raw/refs/heads/main/stairwayvid.mp4" type="video/mp4">
+            </video>
+          </div>
+          
+          
+          <!-- TEMPLATE
+          <button class="accordion" id="#">[SONG NAME] – [YEAR FIRST RELEASED]</button>
+          <div class="panel">
+            <h3>Did You Know?</h3>
+            <h4>
+              [SHORT, 1 LINE FACT ABOUT SONG]
+            </h4>
+            <p>
+              [SONG FACT EXPLAINED]<br>
+              Source: <a href="#">www.[SOURCE NAME].com</a>
+            </p>
+            
+            <img id="#" class="album-cover" src="images/#" alt="[SONG NAME] – Led Zeppelin" style="width:100%;max-width:300px">
+              <br>Source: <a href="#">www.[SOURCE NAME].com</a> 
+          </div>
+          -->
+
+          <div id="myModal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="img01">
+            <div id="caption"></div>
+          </div>
+        </div>
+
+        <div class="sidebar right-panel">
+        </div>
+      </div>
+<!----------------------------------------------------------------------->
+      <div class="footer">
+        <p>&copy; 2026 Reto Retro. All rights reserved.</p>
+        <a href="Disclaimer.html">Disclaimer</a>
+      </div>
+
+    </div>
+    <script src="JavaScript/java.js"></script>
+  </body>
+</html>

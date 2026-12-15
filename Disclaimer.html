@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Reto Retro - Home Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript/searchdata.js"></script>
+  </head>
+  
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <a href="HomePage.html" class="logo-link"><img src="images/Retologo.png" alt="Reto Retro Logo" class="logo-img"></a>
+          <div class="header-title">
+          <a href="HomePage.html">Home Page</a>
+          |
+          <a href="ContentPage.html">Music and Facts</a>
+          |
+          <a href="RequestForm.html">Request Form</a>
+        </div>
+        
+        <div class="right">
+          <details class="search">
+            <summary class="searchbox">
+              <img src="images/searchicon.png" class="search-icon" alt="Search Icon">
+              <input type="text" id="Searchbar" placeholder="Search..." title="Type in a category" oninput="search()">
+            </summary>
+
+            <div class="search-content">
+              <ul id="Menu"></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+      
+      <div class="main">
+        <div class="sidebar left-panel">
+          <div class="dropdown">
+            <button class="dropbtn">
+              <img src="images/menubutton.png">
+            </button>
+
+            <div class="dropdown-content">
+              <a href="HomePage.html">Home Page</a>
+              <a href="ContentPage.html">Music and Facts</a>
+              <a href="RequestForm.html">Request Form</a>
+              <a href="Disclaimer.html">Disclaimer</a>
+            </div>
+          </div>
+          
+          <center><h3>Request Form</h3></center>
+          <p>If you’d like to request more facts about a certain genre, album, or singer, please follow the link below to the request form and give us your request!</p>
+          <center><a href="RequestForm.html">Request Form</a></center>
+        </div>
+                
+        <div class="content">
+          <center><h1>Disclaimer</h1></center>
+          <p style="font-size: 18px">
+All content on this website is for <b>educational and informational purposes only</b>. The information provided is based on research and personal opinions, and <b>may not be accurate or up-to-date</b>. We do not and will not claim to be experts in the field of music or history, and we encourage users to verify any information they find on this site with other sources.<br><br>
+Unauthorised access to, or interference with, this website is <b>prohibited and may be an offence under the <a href="https://www.legislation.gov.uk/ukpga/1990/18/contents">Computer Misuse Act 1990</a></b>. If you find a security problem, please report it to <b><a href="mailto:reto2retro@gmail.com">reto2retro@gmail.com</a></b> rather than exploiting it.</p>
+        </div>
+  
+        <div class="sidebar right-panel">
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>&copy; 2026 Reto Retro. All rights reserved.</p>
+      </div>
+    </div>
+    <script src="JavaScript/java.js"></script>
+  </body>
+</html>
