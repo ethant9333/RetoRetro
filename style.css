@@ -205,6 +205,7 @@ details[open] .search-content {
   margin-top: 10px;
   margin-left: 10px;
   font-size: 20px;
+  text-align: center;
   }
 
 .left-panel p {
@@ -214,12 +215,14 @@ details[open] .search-content {
   margin-left: 15px;
   margin-right: 10px;
   line-height: 20px;
+  text-align: center;
 }
 
 .left-panel a {
   margin-top: 10px;
   margin-left: 10px;
   line-height: 20px;
+  text-align: center;
 }
 
 /* Dropdown Button */
