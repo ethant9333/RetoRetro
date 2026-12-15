@@ -222,7 +222,7 @@ details[open] .search-content {
   margin-top: 10px;
   margin-left: 10px;
   line-height: 20px;
-  text-align: center;
+  align-items: center;
 }
 
 /* Dropdown Button */
