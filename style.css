@@ -343,11 +343,6 @@ details[open] .search-content {
   margin-bottom: 10px;
 }
 
-.iframe {
-  max-width: 100%;
-  height: auto;
-}
-
 .right-panel {
   width: 150px;
   background-color: #ffffff;
