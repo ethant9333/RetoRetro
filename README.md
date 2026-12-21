@@ -16,6 +16,9 @@ A website about rock music history, sharing the stories and surprising facts beh
 - **HTML:** built using experience and skills developed in college.
 - **CSS:** built using experience and skills developed in college.
 - **JavaScript:** created by Copilot AI and Claude AI, as I am new to JavaScript.
+- **Logos and buttons:** I made them using Canva (I did not use the AI feature)
+- **Images, album covers, videos:** **ALL** album covers and videos **are not** mine, and will always be sourced.
+- **Facts, information and explanations:** Majority of facts and information are sourced from other song-fact websites. Explanations and summaries are usually created and written using AI.
 
 Request form powered by Microsoft Forms. Hosted on GitHub Pages.
 
@@ -23,4 +26,4 @@ Request form powered by Microsoft Forms. Hosted on GitHub Pages.
 Album artwork, music and videos belong to their respective owners. This is an educational, non-commercial project. See the [Disclaimer](https://ethant9333.github.io/RetoRetro/Disclaimer.html).
 
 ## Want To Get In Touch?
-Email address is [reto2retro@gmail.com](mailto:reto2retro@gmail.com)
+Contact me with the email address, [reto2retro@gmail.com](mailto:reto2retro@gmail.com)
