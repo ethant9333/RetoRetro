@@ -25,15 +25,20 @@ html, body {
 .header {
   width: 100%;
   max-width: 100%;
-  height: 100px;
+  height: 75px;
   background-color: #5C8DFF;
   border-bottom: 2px solid black;
   display: flex;
+  text-align: center;
   align-items: center;
   justify-content: space-between;
   padding: 10px;
   font-size: 32px;
   font-weight: bold;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
   }
 
 .logo-link {
@@ -229,8 +234,9 @@ details[open] .search-content {
 .dropbtn {
   align-items: left;
   display: block;
-  height: 200px;
-  width: 200px;
+  width: 100%;
+  max-width: 150px;
+  height: auto;
   margin: 0 auto;
   background-color: #ffffff;
   border: none;
@@ -240,7 +246,11 @@ details[open] .search-content {
 
 .dropbtn img {
   width: 100%;
+  max-width: 150px;
   height: auto;
+  min-height: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
 }
 
 /* The container <div> - needed to position the dropdown content */
@@ -556,6 +566,7 @@ details[open] .search-content {
   background-color: rgb(0,0,0); /* Fallback color */
   background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
   align-items: center;
+  z-index: 20;
 }
 
 /* Modal Content (image) */
@@ -684,19 +695,32 @@ details[open] .search-content {
   text-align: center;
   position: sticky;
   bottom: 0;
-  }
+}
 
 .footer p {
   color: #ffffff;
   font-family: "Helvetica Neue", Arial, sans-serif;
-  font-size: 18px;
+  font-size: 10px;
   margin: 0;
 }
 
 .footer a {
   color: #ffffff;
   font-family: "Helvetica Neue", Arial, sans-serif;
-  font-size: 12px;
+  font-size: 10px;
   text-decoration: underline;
   margin-left: 10px;
+}
+
+.sub-footer {
+  padding: 12px 10px;
+  background-color: #ffffff;
+  border-top: 1px solid #000000;
+  text-align: center;
+}
+
+.sub-footer p {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
 }
