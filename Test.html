@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script>
+        // UNDER DEVELOPMENT: delete this block when the page is finished
+    if (!location.search.includes("preview")) {
+      location.replace("Devpage.html");
+    }
+    </script>
+    <title>Reto Retro – [ARTIST NAME]</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="JavaScript/searchdata.js"></script>
+  </head>
+  <!----------------------------------------------------------------------->
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <a href="HomePage.html" class="logo-link"><img src="images/Retologo.png" alt="Reto Retro Logo" class="logo-img"></a>
+        <!----------------------------------------------------------------------->      
+        <div class="header-title">
+          <a href="HomePage.html">Home Page</a>
+          |
+          <a href="RequestForm.html">Request Form</a>
+        </div>
+        <!----------------------------------------------------------------------->      
+        <div class="right">
+          <details class="search">
+            <summary class="searchbox">
+              <img src="images/searchicon.png" class="search-icon" alt="Search Icon">
+              <input type="text" id="Searchbar" placeholder="Search..." title="Type in a category" oninput="search()">
+            </summary>
+
+            <div class="search-content">
+              <ul id="Menu"></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+      <!----------------------------------------------------------------------->
+      <div class="main">
+        <div class="sidebar left-panel">
+          <div class="dropdown">
+            <button class="dropbtn">
+              <img src="images/menubutton.png">
+            </button>
+            <!----------------------------------------------------------------------->
+            <div class="dropdown-content">
+              <a href="HomePage.html">Home Page</a>
+              <a href="ContentPage.html">Music & Facts</a>
+              <a href="RequestForm.html">Request Form</a>
+              <a href="Disclaimer.html">Disclaimer</a>
+            </div>
+          </div>
+          <!----------------------------------------------------------------------->
+          <center><h3>Request Form</h3></center>
+          <p>
+            If you’d like to request more facts about a certain genre, album, or singer, please follow the link below to the request form and give us your request!
+          </p>
+          <!----------------------------------------------------------------------->
+          <center><a href="RequestForm.html">Request Form</a></center>
+        </div>
+        <!----------------------------------------------------------------------->
+        <div class="content">
+          <h1>[ARTIST NAME]</h1>
+          <!--Maybe add a picture of the band/artist here under their name???-->
+          <p>
+            [DESCRIPTION ABOUT BAND OVERVIEW]
+          </p>
+          <!----------------------------------------------------------------------->
+          <p>
+            If you want to see their website, click this link: <a href="#">www.[WEBSITE NAME].com</a>
+          </p>
+          <!----------------------------------------------------------------------->
+          <div class="row-buttons">
+            <!--Back button-->
+            <button onclick="location.href='ContentPage.html'">Back</button>
+            <!--Expand/Collapse All button-->
+            <button id="toggle-all">Expand All</button>
+          </div>
+          <!----------------------------------------------------------------------->
+          <button class="accordion" id="#">[SONG NAME] – [YEAR]</button>
+          <div class="panel">
+            <h3>Did You Know?</h3>
+            <h4>
+              [SHORT FACT]
+            </h4>
+            <p>
+              [DESCRIPTION ABOUT FACT EXPLAINED]<br>
+              Source: <a href="#">www.[SOURCE NAME].com</a>
+            </p>
+            <!----------------------------------------------------------------------->
+            <center><img id="#" class="album-cover" src="images/#" alt="[SONG NAME] – [ARTIST NAME]" style="width:100%;max-width:300px">
+              <br>Source: <a href="#">www.[SOURCE NAME].com</a>
+            </center>
+            <!----------------------------------------------------------------------->
+            <p>
+              If you would like to watch the entire video, click this <a href="#">link</a> to take you to their official YouTube video.
+            </p>
+            <!----------------------------------------------------------------------->
+          </div>
+          <!----------------------------------------------------------------------->
+          <button class="accordion" id="#">[SONG NAME] – [YEAR]</button>
+          <div class="panel">
+            <h3>Did You Know?</h3>
+            <h4>
+              [DESCRIPTION ABOUT SHORT FACT]
+            </h4>
+            <p>
+              [DESCRIPTION ABOUT FACT EXPLAINED]<br>
+              Source: <a href="#">www.[SOURCE NAME].com</a>
+            </p>
+            
+            <img id="#" class="album-cover" src="images/#" alt="[SONG NAME] – [ARTIST NAME]" style="width:100%;max-width:300px">
+              <br>Source: <a href="#">www.[SOURCE NAME].com</a> 
+          </div>
+          <!----------------------------------------------------------------------->
+          <div id="myModal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="img01">
+            <div id="caption"></div>
+          </div>
+        </div>
+        <!----------------------------------------------------------------------->
+        <div class="sidebar right-panel">
+        </div>
+      </div>
+      <!----------------------------------------------------------------------->
+      <div class="sub-footer">
+        Album artwork, music and videos belong to their respective owners.
+      </div>
+      <div class="footer">
+        <p>&copy; 2026 Reto Retro. All rights reserved.</p>
+        <a href="Disclaimer.html">Disclaimer</a>
+      </div>
+    </div>
+    <script src="JavaScript/java.js"></script>
+  </body>
+</html>
